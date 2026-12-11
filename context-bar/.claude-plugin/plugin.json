@@ -1,0 +1,10 @@
+{
+  "name": "context-bar",
+  "version": "0.1.0",
+  "description": "A line above the prompt: the model and effort, how full the context window is, and your session and weekly usage limits with reset countdowns; toggle with /context-bar",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "format37"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "token-speed",
+  "version": "0.1.0",
+  "description": "A one-line band above the prompt: output tokens per second over the last hour as a braille dot chart, with live, average and peak numbers.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "format37"
+  },
+  "license": "MIT"
+}

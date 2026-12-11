@@ -1,0 +1,18 @@
+{
+  "name": "format37-plugins",
+  "owner": {
+    "name": "format37"
+  },
+  "plugins": [
+    {
+      "name": "context-bar",
+      "source": "./context-bar",
+      "description": "A line above the prompt: the model and effort, how full the context window is, and your session and weekly usage limits with reset countdowns; toggle with /context-bar"
+    },
+    {
+      "name": "token-speed",
+      "source": "./token-speed",
+      "description": "A one-line band above the prompt: output tokens per second over the last hour as a braille dot chart, with live, average and peak numbers."
+    }
+  ]
+}
